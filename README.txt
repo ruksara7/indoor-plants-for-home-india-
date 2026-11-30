@@ -1,23 +1,50 @@
-PLANTERIE INDOOR PLANT GUIDE — FINAL NETLIFY PACKAGE
+# PLANTERIE – INDOOR PLANT GUIDE
 
-Contents
-- index.html: complete responsive, single-page plant guide.
-- _redirects: Netlify routing fallback.
+### Website Project | Marketing Case Study
 
-Deployment
-- This is a static HTML website. No Node.js, npm install, or build command is required.
-- Upload the ZIP contents (or the project folder) to Netlify Drop.
-- If configuring manually, leave Build command blank and set Publish directory to the project root (.).
+## Project Overview
 
-Mentor-feedback updates included
-- Reworked the copy to sound more practical and less formulaic.
-- Added India-relevant light, seasonal and humidity considerations.
-- Replaced fixed watering calendars with soil-moisture checks and drainage guidance.
-- Qualified claims about indoor plants and air purification.
-- Added room-placement guidance, FAQs, care sources and Planterie product/category links.
+This project presents a responsive, single-page indoor plant guide developed as part of a marketing case study based on Planterie.
 
-Publishing checks
-- Ten illustrative plant images are embedded in index.html. They are not verified original Planterie product photographs; replace them with approved brand/product photography if authentic product imagery is required.
-- Four plants have specific Planterie product links with displayed prices and pot dimensions. The remaining plant sections link to the indoor collection because an exact matching product listing was not verified for each variety.
-- Product prices, stock and dimensions can change. Recheck the live product pages before publishing or promoting them.
-- Review the external source links and all product links in the deployed page before final public release.
+## Project Files
+
+* `index.html` – Complete responsive website.
+* `_redirects` – Netlify routing configuration.
+
+## Technology
+
+* HTML
+* CSS
+* JavaScript
+* Embedded plant images
+
+## Deployment
+
+This is a static website. No Node.js, npm installation or build command is required.
+
+To deploy using Netlify:
+
+1. Upload the project folder or ZIP contents to Netlify Drop.
+2. Leave the build command blank.
+3. Set the publish directory to the project root.
+
+## Improvements Based on Mentor Feedback
+
+* Reworked the content to make plant-care information more practical and reader-friendly.
+* Added India-specific sunlight, seasonal and humidity considerations.
+* Replaced fixed watering schedules with soil-moisture-based guidance.
+* Added room-wise plant recommendations and FAQs.
+* Qualified claims about indoor air purification.
+* Included relevant Planterie product and collection links.
+* Improved SEO metadata and structured data.
+
+## Project Notes and Limitations
+
+* The website uses illustrative plant images. These are not verified official Planterie product photographs.
+* Specific product links, prices and pot dimensions are included for four plants. Other plant sections use the relevant indoor plant collection link.
+* Product availability, pricing and dimensions should be verified against the live listings before publication.
+* External references and product links should be checked before final deployment.
+
+## Disclaimer
+
+This is an independent educational and marketing case-study project based on publicly available information about Planterie. It is not an official Planterie website and is not affiliated with or endorsed by the brand.
